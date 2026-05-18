@@ -1,12 +1,12 @@
 ---
 name: roadbook
-description: 自驾旅游路书完整工具箱 — 路书创建/更新、照片归档、路线图生成（Leaflet+OSRM）、路书PDF生成
+description: 自驾旅游路书完整工具箱 — 路书创建/更新、照片归档、路线图生成（Leaflet+OSRM）、数据分析、路书HTML或PDF生成
 category: travel
 ---
 
 # 🚗 自驾路书完整工具箱
 
-集路书模板、照片管理、地图生成、PDF输出于一体的自驾游记录系统。
+集路书创建/更新、照片管理、地图生成、数据分析、PDF输出于一体的自驾游记录系统。
 
 ---
 
